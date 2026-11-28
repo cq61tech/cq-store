@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:57:07Z",
+  "updatedAt": "2026-11-28T23:16:48Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,22 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "v0.7.0",
-      "whatsNew": "## What's New in WhatsPosed v0.7.0\r\n\r\n### Fixes\r\n- **IGStatus:** Fixed the `GetViewConversation method not found` error on newer WhatsApp `2.26.46.xx` builds (including `2.26.46.82`) by resolving the conversation view method across the `ConversationsFragment` hierarchy",
+      "latestVersion": "v0.7.2",
+      "whatsNew": "## What's New in WhatsPosed v0.7.2\r\n\r\n### Fixes\r\n- **Floating Bottom Bar:** Fixed a crash (`NullPointerException` in `dispatchDetachedFromWindow`) when closing WhatsApp from recents on One UI 8 / Android 16 by deferring overlay view removal during window detach\r\n- **Chat Floating Tools:** Fixed bottom-row button labels being clipped inside the expanded tools panel by dynamically measuring the panel's content height instead of using a fixed size\r\n-",
       "releases": [
+        {
+          "tag": "v0.7.2",
+          "name": "WhatsPosed v0.7.2",
+          "publishedAt": "2026-11-28T18:33:37Z",
+          "notes": "## What's New in WhatsPosed v0.7.2\r\n\r\n### Fixes\r\n- **Floating Bottom Bar:** Fixed a crash (`NullPointerException` in `dispatchDetachedFromWindow`) when closing WhatsApp from recents on One UI 8 / Android 16 by deferring overlay view removal during window detach\r\n- **Chat Floating Tools:** Fixed bottom-row button labels being clipped inside the expanded tools panel by dynamically measuring the panel's content height instead of using a fixed size\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.7.2.568C1514.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.2/WhatsPosed-0.7.2.568C1514.apk",
+              "size": 17432543
+            }
+          ]
+        },
         {
           "tag": "v0.7.0",
           "name": "WhatsPosed v0.7.0",
@@ -144,19 +157,6 @@
               "size": 10209540
             }
           ]
-        },
-        {
-          "tag": "v0.6.2",
-          "name": "WhatsPosed v0.6.2",
-          "publishedAt": "2026-11-21T10:06:12Z",
-          "notes": "## What's New in v0.6.2\r\n\r\nExpanded the **Chat Tools Bubble** into a 2x2 Material 3 Expressive tool panel with three new utilities:\r\n\r\n- **Text Repeater:** Repeat text or emojis into a single message with selectable separators (new line, space, or none). Supports inserting into the input box or sending immediately, with a 60,000-character safety limit.\r\n- **Snippets:** Save frequently used messages and templates persistently with optional titles. Tap any snippet to insert it into the chat input, send it instantly with one tap, or remove it anytime.\r\n- **Timer Send:** Schedule a message with quick presets (`10s`, `30s`, `60s`, `5m`) or a custom countdown in seconds. Displays a live amber countdown badge on the floating bubble with one-tap cancellation.\r\n- **Draft Auto-Fill:** Message Bomber, Text Repeater, Snippets, and Timer Send now automatically pull any existing draft text from the chat input box.",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.2.D89040C9.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.2/WhatsPosed-0.6.2.D89040C9.apk",
-              "size": 10151744
-            }
-          ]
         }
       ]
     },
@@ -177,23 +177,23 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "v0.9.0-b25",
-      "whatsNew": "• Added pop up\r\n• Fixed bugs\r\n• Fixed important bugs\r\n\r\n## We recommend using universal.apk file",
+      "latestVersion": "v0.9.2",
+      "whatsNew": "# 🚀 v0.9.2 - One UI Support is Finally Here!!\r\n\r\nBig one for Samsung folks 🎉 **One UI 7 - 8.5 (Android 15 & 16)** is now officially supported!\r\n\r\n### 🔥 What's new\r\n- Added full Samsung One UI 7 to 8.5 support 📱\r\n- Fixed the annoying double-pill bug on One UI! Samsung's stock grey bar (`GestureHintDrawable` + `NavigationHandle` child view) used to sit right underneath the custom pill. Now it stays completely hidden while your custom style is on, and pops straight back if you turn it off ✨\r\n- Stopped hooking random SystemUI sub-processes (`:edgelighting`, `:screenshot`) and `android` 🧹 Keeps things cleaner and avoids unnecessary overhead.\r\n\r\n### 📦 Download note\r\nWe strongly recommend using the **universal APK**! Grab that one first, and only try the `-debug` build if something acts weird on your ROM.\r\n\r\nMake sure **System UI** is ticked in your LSPosed scope and restart System UI after updating. Enjoy! 😎",
       "releases": [
         {
-          "tag": "v0.9.0-b25",
-          "name": "MyColourfulGesture V0.9.0-b25",
-          "publishedAt": "2026-11-26T14:25:50Z",
-          "notes": "• Added pop up\r\n• Fixed bugs\r\n• Fixed important bugs\r\n\r\n## We recommend using universal.apk file",
+          "tag": "v0.9.2",
+          "name": "MyColourfulGesture v0.9.2",
+          "publishedAt": "2026-11-28T19:10:40Z",
+          "notes": "# 🚀 v0.9.2 - One UI Support is Finally Here!!\r\n\r\nBig one for Samsung folks 🎉 **One UI 7 - 8.5 (Android 15 & 16)** is now officially supported!\r\n\r\n### 🔥 What's new\r\n- Added full Samsung One UI 7 to 8.5 support 📱\r\n- Fixed the annoying double-pill bug on One UI! Samsung's stock grey bar (`GestureHintDrawable` + `NavigationHandle` child view) used to sit right underneath the custom pill. Now it stays completely hidden while your custom style is on, and pops straight back if you turn it off ✨\r\n- Stopped hooking random SystemUI sub-processes (`:edgelighting`, `:screenshot`) and `android` 🧹 Keeps things cleaner and avoids unnecessary overhead.\r\n\r\n### 📦 Download note\r\nWe strongly recommend using the **universal APK**! Grab that one first, and only try the `-debug` build if something acts weird on your ROM.\r\n\r\nMake sure **System UI** is ticked in your LSPosed scope and restart System UI after updating. Enjoy! 😎",
           "assets": [
             {
-              "name": "MyColourfulGesture-v0.9.0-b25-debug.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.0-b25/MyColourfulGesture-v0.9.0-b25-debug.apk",
-              "size": 58239150
+              "name": "MyColourfulGesture-v0.9.2-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.2/MyColourfulGesture-v0.9.2-debug.apk",
+              "size": 58255534
             },
             {
-              "name": "MyColourfulGesture-v0.9.0-b25-universal.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.0-b25/MyColourfulGesture-v0.9.0-b25-universal.apk",
+              "name": "MyColourfulGesture-v0.9.2-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.2/MyColourfulGesture-v0.9.2-universal.apk",
               "size": 3000816
             }
           ]
