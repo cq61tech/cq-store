@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:49:54Z",
+  "updatedAt": "2026-12-03T19:16:29Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,48 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "v0.7.2",
-      "whatsNew": "## What's New in WhatsPosed v0.7.2\r\n\r\n### Fixes\r\n- **Floating Bottom Bar:** Fixed a crash (`NullPointerException` in `dispatchDetachedFromWindow`) when closing WhatsApp from recents on One UI 8 / Android 16 by deferring overlay view removal during window detach\r\n- **Chat Floating Tools:** Fixed bottom-row button labels being clipped inside the expanded tools panel by dynamically measuring the panel's content height instead of using a fixed size\r\n-",
+      "latestVersion": "v0.7.9",
+      "whatsNew": "### Changes in v0.7.9\r\n- Shortened the LSPosed module description (`app_desc`) for English and Turkish.\r\n- Bumped `versionCode` to `30` (`io.github.cq61tech.whatsposed`).\r\n-",
       "releases": [
+        {
+          "tag": "v0.7.9",
+          "name": "WhatsPosed v0.7.9",
+          "publishedAt": "2026-12-03T15:35:17Z",
+          "notes": "### Changes in v0.7.9\r\n- Shortened the LSPosed module description (`app_desc`) for English and Turkish.\r\n- Bumped `versionCode` to `30` (`io.github.cq61tech.whatsposed`).\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.7.9.2B93C681.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.9/WhatsPosed-0.7.9.2B93C681.apk",
+              "size": 17820419
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.7",
+          "name": "WhatsPosed v0.7.7",
+          "publishedAt": "2026-12-03T14:50:30Z",
+          "notes": "> **Heads up before updating:** The package name changed from `com.cq61tech.whatsposed` to `io.github.cq61tech.whatsposed` to meet official LSPosed repository requirements. Android will install this as a separate app.\r\n>\r\n> **How to migrate without losing settings:**\r\n> 1. Open your current WhatsPosed and export/backup your config.\r\n> 2. Install v0.7.7 and restore your backup.\r\n> 3. Enable the new WhatsPosed entry for WhatsApp in LSPosed, then uninstall the old one and force-stop WhatsApp.\r\n\r\n### Changes in v0.7.7\r\n- Migrated `applicationId` to `io.github.cq61tech.whatsposed` (`versionCode` bumped to 28) in preparation for the official LSPosed Modules Repository.\r\n- Updated internal package checks in `App.kt` and `RootDiagnostics.kt` to match the new package ID.\r\n- Keeps full WhatsApp `2.26.47.xx` support, SkeuoUI (iOS 6), iOS 27 Liquid Glass, MIUIx, Monet/Material You UI, Unified Quick Tools Hub, flexible message tools, and HeroPlayer status video controls.\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.7.7.CAB4712D.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.7/WhatsPosed-0.7.7.CAB4712D.apk",
+              "size": 17820939
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.6",
+          "name": "WhatsPosed v0.7.6 — Sorry for Late Update",
+          "publishedAt": "2026-12-03T14:22:14Z",
+          "notes": "**WhatsPosed v0.7.6** adds full compatibility for **WhatsApp 2.26.47.xx**, merges key upstream DexKit/Unobfuscator stability fixes, and delivers a major visual and tactile overhaul to the **SkeuoUI (iOS 6 Classic)** theme.\r\n\r\n---\r\n\r\n### WhatsApp Compatibility\r\n- **Added support for WhatsApp `2.26.47.xx`** (`arrays.xml` version targets updated).\r\n- Synced core compatibility fixes from upstream WaEnhancer `1.6.7` / `1.6.8`.\r\n\r\n### SkeuoUI (iOS 6 Classic) Upgrades\r\n- **3D Dock Base Glow & Drag-to-Switch:** Removed the square active tab overlay. The active tab now casts a clipped radial white glow directly across the 3D perspective shelf and front metallic lip, with smooth drag-to-switch navigation and haptic feedback across tabs.\r\n- **Brushed Metallic Chrome FAB:** Replaced the flat FAB with a procedural horizontally-brushed anodized metal button wrapped in a polished chrome bezel, specular pillow highlights, and physical press depth.\r\n- **Accent Color Picker:** Added 4 selectable accent styles in SkeuoUI settings — **Green** (default), **Silver**, **iOS Blue**, and **System Monet**.\r\n- **Glossy Navigation Bar & Readability:** Prevented wallpaper mode from stripping the split-gloss iOS 6 top bar. Added crisp iOS 6 text drop shadows, lifted dim gray chat subtitles over busy wallpapers, and tuned the default readability dim to 42%.\r\n\r\n### Core & Stability Fixes\r\n- **DexKit & Module Update Stability:** Reopen DexKit directly from memory and resolve the updated module APK path cleanly after updates.\r\n- **IGStatus & Chat Filter Layout:** Fixed `ConversationsFragment` hierarchy and header height resolution so IGStatus loads reliably and hiding chat filters no longer leaves an empty gap.\r\n- **Status Expiration Time:** Cached missing status timestamp getters instead of failing repeatedly on every launch.\r\n- **Conversation Listener & General Fixes:** Refactored `ConversationItemListener` and ported stability fixes from upstream Plus patches.\r\n- **Build Versioning:** Fixed `versionName` reporting in `app/build.gradle.kts` (previously stuck at `0.7.2`).\r\n\r\nI an Sorry to everyone for being late.",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.7.6.FC4CED4E.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.6/WhatsPosed-0.7.6.FC4CED4E.apk",
+              "size": 17820931
+            }
+          ]
+        },
         {
           "tag": "v0.7.2",
           "name": "WhatsPosed v0.7.2",
@@ -118,45 +157,6 @@
               "size": 10330316
             }
           ]
-        },
-        {
-          "tag": "v0.6.6",
-          "name": "WhatsPosed v0.6.6",
-          "publishedAt": "2026-11-21T21:30:27Z",
-          "notes": "## What's New in v0.6.6\r\n\r\n### Liquid Glass Chat UI\r\nAdded a modern floating glass chat interface under **Customization > Conversation > Liquid Glass chat UI**:\r\n\r\n- **Separated Floating Islands:** Replaces flat top and bottom panels with sleek, separated liquid-glass islands — a compact back/avatar pill, a roomy contact header pill, a right action menu pill, a floating glass message composer capsule, and a detached circular mic/send button.\r\n- **Real-Time Backdrop Refraction:** Floats the conversation list and wallpaper cleanly underneath both the header and composer so scrolling messages refract live through the glass using an **Android 13+ AGSL RuntimeShader** (edge light bending, subtle chromatic dispersion, and specular highlights), with a smooth frosted-glass fallback on older Android versions.\r\n- **Material Expressive Compatible:** Automatically coordinates with Material Expressive so chat headers and composers remain crisp and unobstructed.\r\n\r\n### Elastic Message Stretch & Dedicated Editor\r\nAdded fluid, physics-based message interaction under **Customization > Conversation > Elastic message stretch**:\r\n\r\n- **Gel-Like Spring Physics:** Hold and drag any message bubble to stretch it smoothly toward your finger with volume-preserving squash-and-stretch and 3D perspective tilt, then release for a lively bouncy rebound — while keeping native swipe-to-reply, scrolling, and long-press reactions intact.\r\n- **Dedicated Editor with Live Preview:** Organized into a single clean preference entry that opens a custom Compose editor featuring **interactive preview bubbles** you can drag and bounce in real time, quick presets (**Soft**, **Jelly**, **Bouncy**), sliders for **Stretch distance**, **Bounce intensity**, **Jelly squash & stretch**, **3D tilt & rotation**, and **Hold delay**, plus a haptic feedback toggle and one-tap reset.\r\n\r\n### Chat Video Player Tools\r\nAdded enhanced gesture and speed controls for in-chat videos under **Media > Video > Chat video player tools**:\r\n\r\n- **Double-Tap Seeking:** Double-tap the left or right side of a video to skip **-10s / +10s** with an on-screen indicator.\r\n- **Playback Speed Pill:** Switch speeds on the fly (`1x`, `1.25x`, `1.5x`, `2x`, `2.5x`, `0.5x`) via a floating glass speed pill hooked directly into WhatsApp's Hero player.\r\n- **Edge Swipe Controls:** Swipe vertically along the left edge to adjust **screen brightness** and along the right edge to adjust **media volume** with a live progress indicator.\r\n-",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.6.B66CF1B4.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.6/WhatsPosed-0.6.6.B66CF1B4.apk",
-              "size": 10313932
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.5",
-          "name": "WhatsPosed v0.6.5",
-          "publishedAt": "2026-11-21T18:36:36Z",
-          "notes": "## What's New in v0.6.5\r\n\r\n### Status Playback Controls\r\nAdded a floating, vertically draggable control pill for status viewing under **General > Status > Status playback controls**:\r\n\r\n- **Clean Fullscreen Toggle:** Hide all status chrome (progress bars, header, captions, and reply/reaction bar) with a single tap for distraction-free viewing, and restore everything cleanly on tap again.\r\n- **Video Playback Controls:** Directly hooks WhatsApp's `WaFbHeroPlayer` and underlying `HeroPlayer` to support **-5s / +5s seeking**, **instant pause/resume**, and **playback speed switching** (`1x`, `1.5x`, `2x`, `0.5x`), automatically resetting to `1x` on new video statuses.\r\n\r\n### Chat Floating Tools Upgraded to 3×2\r\nExpanded the floating chat tools menu with two new tools matching the Material Expressive / Monet dialog style:\r\n\r\n- **Text Styles (Unicode & WA Formatting):** Automatically pulls your current draft from the message box and live-previews styles including **Bold**, **Italic**, **Bold Italic**, **Monospace**, **Small Caps**, **Spaced**, **Bubbles**, **Upside Down**, **Bold Quote**, **Code Block**, and **Strikethrough** — insert or send in one tap.\r\n- **Spoiler & Blank Messages:**\r\n  - **Read More Spoiler:** Create collapsible teaser + hidden text messages using `U+3164` filler (includes a note that WhatsPosed's *\"Remove Read More\"* option may prevent collapsing locally).\r\n  - **Blank Message:** Send short, medium, or tall invisible messages using `U+FFA0` (Halfwidth Hangul Filler) without triggering WhatsApp's empty-message check.\r\n  -",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.5.F3F29EC2.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.5/WhatsPosed-0.6.5.F3F29EC2.apk",
-              "size": 10259208
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.4",
-          "name": "WhatsPosed v0.6.4",
-          "publishedAt": "2026-11-21T13:12:46Z",
-          "notes": "## What's New in v0.6.4\r\n\r\n### Liquid Glass Dock Preset (iOS 26 Style)\r\nAdded a new **Liquid Glass** style preset under **Customization > Home Screen > Floating Bottom Bar > Style Preset**:\r\n\r\n- **Real-Time AGSL Glass Refraction (Android 13+):** Uses hardware-accelerated `RuntimeShader` for live edge refraction, subtle chromatic dispersion, and specular glass rim highlights (with automatic frosted glass fallback on older Android versions).\r\n- **Interactive Magnifying Lens & Fluid Physics:** Press and hold or swipe horizontally across the dock to reveal a magnifying liquid lens that refracts the tabs underneath in real time, stretches with velocity-reactive jelly/spring physics, gives subtle haptic feedback across tabs, and snaps smoothly to switch pages on release.\r\n- **Scroll-Hide Anchoring:** The liquid lens stays cleanly synchronized with the dock when hiding or revealing on scroll.\r\n\r\n### Material Expressive UI Engine (Android 16 QPR2)\r\nIntroduced a dedicated, modular **Material Expressive** editor with a live preview card under **Customization > General > Material Expressive**:\r\n\r\n- **Presets & Dynamic Monet Control:** Choose between `QPR2`, `Subtle`, and `Full Monet` presets, switch color sources (`Monet`, `Neutral`, `Custom`), dial in Monet intensity (`0–100%`), and sync directly with the built-in Monet color engine without conflicts.\r\n- **Customizable Card Geometry:** Switch between `Segmented`, `Rounded`, and `Soft` card styles with adjustable outer corner radius (`10–30dp`), card spacing (`0–8dp`), optional subtle tonal outlines, and flat divider removal.\r\n- **Modular Surface Toggles:** Independently enable or disable Expressive styling for chat list cards, settings and info panels, seamless top toolbar and single-pill search bar, chat composer bar (without touching wallpapers), expressive squircle FABs, dialogs/bottom sheets, and automatic Monet palette syncing for the **Chat Tools Bubble**.",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.4.3C06C169.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.4/WhatsPosed-0.6.4.3C06C169.apk",
-              "size": 10209540
-            }
-          ]
         }
       ]
     },
@@ -170,16 +170,34 @@
       "author": "cq61tech",
       "shortDescription": "LSPosed module that restyles the gesture pill: color, gradient, shapes, animation",
       "description": "LSPosed module that restyles the gesture pill: color, gradient, shapes, animation",
-      "license": "",
+      "license": "MIT",
       "iconUrl": "https://raw.githubusercontent.com/cq61tech/MyColourfulGesture/main/screenshots/logo.png",
       "bannerUrl": "",
       "sourceUrl": "https://github.com/cq61tech/MyColourfulGesture",
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "v0.9.2",
-      "whatsNew": "# 🚀 v0.9.2 - One UI Support is Finally Here!!\r\n\r\nBig one for Samsung folks 🎉 **One UI 7 - 8.5 (Android 15 & 16)** is now officially supported!\r\n\r\n### 🔥 What's new\r\n- Added full Samsung One UI 7 to 8.5 support 📱\r\n- Fixed the annoying double-pill bug on One UI! Samsung's stock grey bar (`GestureHintDrawable` + `NavigationHandle` child view) used to sit right underneath the custom pill. Now it stays completely hidden while your custom style is on, and pops straight back if you turn it off ✨\r\n- Stopped hooking random SystemUI sub-processes (`:edgelighting`, `:screenshot`) and `android` 🧹 Keeps things cleaner and avoids unnecessary overhead.\r\n\r\n### 📦 Download note\r\nWe strongly recommend using the **universal APK**! Grab that one first, and only try the `-debug` build if something acts weird on your ROM.\r\n\r\nMake sure **System UI** is ticked in your LSPosed scope and restart System UI after updating. Enjoy! 😎",
+      "latestVersion": "build-29",
+      "whatsNew": "",
       "releases": [
+        {
+          "tag": "build-29",
+          "name": "Build 29",
+          "publishedAt": "2026-12-03T17:54:35Z",
+          "notes": "",
+          "assets": [
+            {
+              "name": "MyColourfulGesture-build29-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-29/MyColourfulGesture-build29-debug.apk",
+              "size": 58255562
+            },
+            {
+              "name": "MyColourfulGesture-build29-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-29/MyColourfulGesture-build29-universal.apk",
+              "size": 3000844
+            }
+          ]
+        },
         {
           "tag": "v0.9.2",
           "name": "MyColourfulGesture v0.9.2",
