@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:16:29Z",
+  "updatedAt": "2026-12-04T12:40:04Z",
   "items": [
     {
       "id": "whatsposed",
@@ -177,23 +177,23 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "build-29",
-      "whatsNew": "",
+      "latestVersion": "v0.9.3",
+      "whatsNew": "> **Heads up before updating:** The package name changed from `com.mycolourfulgesture` to `io.github.cq61tech.mycolourfulgesture` for the official LSPosed repository. Export your settings before updating, install v0.9.3, import your backup, enable the new entry in LSPosed, and uninstall the old app.\r\n\r\n### Changes in v0.9.3\r\n- Migrated `applicationId` to `io.github.cq61tech.mycolourfulgesture` (`versionCode` base bumped to `102`) for official LSPosed repository submission.\r\n- Updated config provider authority, self-package check, and Xposed scope list to match the new package ID.\r\n- Added full `LICENSE` file.\r\n-",
       "releases": [
         {
-          "tag": "build-29",
-          "name": "Build 29",
-          "publishedAt": "2026-12-03T17:54:35Z",
-          "notes": "",
+          "tag": "v0.9.3",
+          "name": "MyColourfulGesture v0.9.3",
+          "publishedAt": "2026-12-03T19:56:39Z",
+          "notes": "> **Heads up before updating:** The package name changed from `com.mycolourfulgesture` to `io.github.cq61tech.mycolourfulgesture` for the official LSPosed repository. Export your settings before updating, install v0.9.3, import your backup, enable the new entry in LSPosed, and uninstall the old app.\r\n\r\n### Changes in v0.9.3\r\n- Migrated `applicationId` to `io.github.cq61tech.mycolourfulgesture` (`versionCode` base bumped to `102`) for official LSPosed repository submission.\r\n- Updated config provider authority, self-package check, and Xposed scope list to match the new package ID.\r\n- Added full `LICENSE` file.\r\n-",
           "assets": [
             {
-              "name": "MyColourfulGesture-build29-debug.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-29/MyColourfulGesture-build29-debug.apk",
+              "name": "MyColourfulGesture-v0.9.3-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.3/MyColourfulGesture-v0.9.3-debug.apk",
               "size": 58255562
             },
             {
-              "name": "MyColourfulGesture-build29-universal.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-29/MyColourfulGesture-build29-universal.apk",
+              "name": "MyColourfulGesture-v0.9.3-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.3/MyColourfulGesture-v0.9.3-universal.apk",
               "size": 3000844
             }
           ]
