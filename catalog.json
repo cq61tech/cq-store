@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:06:14Z",
+  "updatedAt": "2026-12-05T23:45:26Z",
   "items": [
     {
       "id": "whatsposed",
@@ -11,18 +11,36 @@
         "com.wmods.wppenhacer"
       ],
       "author": "cq61tech",
-      "shortDescription": "WhatsApp tools for Android",
-      "description": "WhatsApp tools for Android",
+      "shortDescription": "Better WhatsApp with LSPosed",
+      "description": "Better WhatsApp with LSPosed",
       "license": "GPL-3.0",
       "iconUrl": "https://raw.githubusercontent.com/cq61tech/cq-store/main/assets/icons/whatsposed.png",
       "bannerUrl": "",
       "sourceUrl": "https://github.com/cq61tech/WhatsPosed",
       "telegramUrl": "https://t.me/cq61stuff",
-      "websiteUrl": "",
+      "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.7.9",
-      "whatsNew": "### Changes in v0.7.9\r\n- Shortened the LSPosed module description (`app_desc`) for English and Turkish.\r\n- Bumped `versionCode` to `30` (`io.github.cq61tech.whatsposed`).\r\n-",
+      "latestVersion": "v0.8.0",
+      "whatsNew": "WhatsPosed v0.8.0 is here! 🚀\r\n\r\nThe long-awaited v0.8.0 update is finally here! This is one of our biggest releases yet, bringing plenty of new features, upstream improvements, and fixes.\r\n\r\n✨ New Features\r\n\r\n- GhostRoom: A private, RAM-based chat feature with AES-256-GCM encryption, accessible between WhatsPosed users.\r\n- Reaction History: Keep track of removed or changed message reactions, with customizable notification options.\r\n- Document EXIF Stripper: Automatically removes EXIF metadata from shared documents.\r\n- WhatsApp Plus Spoof: Enables selected client-side WhatsApp Plus features, including themes, icons, and stickers.\r\n- Chat Statistics: Explore message counts, media distribution, and your most active chat participants.\r\n- Sticker Saver: Save stickers as transparent PNG or animated WebP.\r\n- Silly Thing: Jumpscary Random: A fun random experience featuring five modes and a shuffle system. 👀\r\n\r\n🔄 Upstream WaEnhancer Updates\r\n\r\nUpdated from WaEnhancer 1.6.7 to 1.6.9, bringing:\r\n\r\n- Support for WhatsApp and WhatsApp Business 2.26.47.\r\n- Hide Launcher Icon feature.\r\n- Tasker integration for sent messages.\r\n- Jump to First Message button.\r\n- More flexible AntiRevoke notification filters.\r\n- Added x86_64 ABI support.\r\n\r\n🛠️ Fixes & Improvements\r\n\r\n- Refined the pinned message bar with a slimmer, frosted-glass appearance.\r\n- Improved alignment and overall UI consistency.\r\n- Fixed bottom message bar visibility and scrolling button positioning.\r\n- Various layout and clipping improvements.\r\n\r\n---\r\n\r\nA huge thank you to everyone supporting WhatsPosed, reporting issues, and helping the project grow.\r\n\r\nEnjoy WhatsPosed v0.8.0! ❤️\r\n\r\nIf you like the project, consider leaving a ⭐ on GitHub. It really helps!",
       "releases": [
+        {
+          "tag": "v0.8.0",
+          "name": "WhatsPosed v0.8.0",
+          "publishedAt": "2026-12-05T21:04:18Z",
+          "notes": "WhatsPosed v0.8.0 is here! 🚀\r\n\r\nThe long-awaited v0.8.0 update is finally here! This is one of our biggest releases yet, bringing plenty of new features, upstream improvements, and fixes.\r\n\r\n✨ New Features\r\n\r\n- GhostRoom: A private, RAM-based chat feature with AES-256-GCM encryption, accessible between WhatsPosed users.\r\n- Reaction History: Keep track of removed or changed message reactions, with customizable notification options.\r\n- Document EXIF Stripper: Automatically removes EXIF metadata from shared documents.\r\n- WhatsApp Plus Spoof: Enables selected client-side WhatsApp Plus features, including themes, icons, and stickers.\r\n- Chat Statistics: Explore message counts, media distribution, and your most active chat participants.\r\n- Sticker Saver: Save stickers as transparent PNG or animated WebP.\r\n- Silly Thing: Jumpscary Random: A fun random experience featuring five modes and a shuffle system. 👀\r\n\r\n🔄 Upstream WaEnhancer Updates\r\n\r\nUpdated from WaEnhancer 1.6.7 to 1.6.9, bringing:\r\n\r\n- Support for WhatsApp and WhatsApp Business 2.26.47.\r\n- Hide Launcher Icon feature.\r\n- Tasker integration for sent messages.\r\n- Jump to First Message button.\r\n- More flexible AntiRevoke notification filters.\r\n- Added x86_64 ABI support.\r\n\r\n🛠️ Fixes & Improvements\r\n\r\n- Refined the pinned message bar with a slimmer, frosted-glass appearance.\r\n- Improved alignment and overall UI consistency.\r\n- Fixed bottom message bar visibility and scrolling button positioning.\r\n- Various layout and clipping improvements.\r\n\r\n---\r\n\r\nA huge thank you to everyone supporting WhatsPosed, reporting issues, and helping the project grow.\r\n\r\nEnjoy WhatsPosed v0.8.0! ❤️\r\n\r\nIf you like the project, consider leaving a ⭐ on GitHub. It really helps!",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.0.092E47E3.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.0/WhatsPosed-0.8.0.092E47E3.apk",
+              "size": 23427259
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.0.092E47E3.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.0/WhatsPosed-Business-0.8.0.092E47E3.apk",
+              "size": 23378131
+            }
+          ]
+        },
         {
           "tag": "v0.7.9",
           "name": "WhatsPosed v0.7.9",
@@ -144,19 +162,6 @@
               "size": 16703169
             }
           ]
-        },
-        {
-          "tag": "v0.6.7",
-          "name": "WhatsPosed v0.6.7",
-          "publishedAt": "2026-11-21T22:32:19Z",
-          "notes": "## What's New in v0.6.7\r\n\r\n### Semantic Release Update Checker\r\nRebuilt the update detection system across both the WhatsPosed app and the WhatsApp home screen popup:\r\n\r\n- **Plain Tag Support:** Switched from legacy commit-hash parsing to full semantic version comparison, natively supporting clean release tags (e.g., `0.6.6`, `0.6.7`) while ignoring draft and pre-release builds.\r\n- **WhatsApp Home Screen Update Popup:** Automatically notifies you on the WhatsApp home screen when a newer WhatsPosed release is published, displaying the new and installed versions, release date, formatted Markdown changelog, and **Update Now** / **Ignore** actions.\r\n- **Rate-Limit Caching & HMA Resilience:** Added a 10-minute in-memory API cache with proper GitHub API headers, duplicate-popup debounce protection, and a `BuildConfig.VERSION_NAME` fallback when package visibility is restricted (e.g., Hide My Applist).\r\n- **Detailed Update Diagnostics:** Added structured logging to LSPosed logs and Logcat (`WhatsPosedUpdate`) covering API responses, version comparisons, and popup triggers.",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.7.177A17F9.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.7/WhatsPosed-0.6.7.177A17F9.apk",
-              "size": 10330316
-            }
-          ]
         }
       ]
     },
@@ -175,11 +180,47 @@
       "bannerUrl": "",
       "sourceUrl": "https://github.com/cq61tech/MyColourfulGesture",
       "telegramUrl": "https://t.me/cq61stuff",
-      "websiteUrl": "",
+      "websiteUrl": "https://cq61tech.github.io/MyColourfulGesture/",
       "repoUrl": "",
-      "latestVersion": "v0.9.3",
-      "whatsNew": "> **Heads up before updating:** The package name changed from `com.mycolourfulgesture` to `io.github.cq61tech.mycolourfulgesture` for the official LSPosed repository. Export your settings before updating, install v0.9.3, import your backup, enable the new entry in LSPosed, and uninstall the old app.\r\n\r\n### Changes in v0.9.3\r\n- Migrated `applicationId` to `io.github.cq61tech.mycolourfulgesture` (`versionCode` base bumped to `102`) for official LSPosed repository submission.\r\n- Updated config provider authority, self-package check, and Xposed scope list to match the new package ID.\r\n- Added full `LICENSE` file.\r\n-",
+      "latestVersion": "build-31",
+      "whatsNew": "",
       "releases": [
+        {
+          "tag": "build-31",
+          "name": "Build 31",
+          "publishedAt": "2026-12-05T19:20:52Z",
+          "notes": "",
+          "assets": [
+            {
+              "name": "MyColourfulGesture-build31-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-31/MyColourfulGesture-build31-debug.apk",
+              "size": 58255562
+            },
+            {
+              "name": "MyColourfulGesture-build31-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-31/MyColourfulGesture-build31-universal.apk",
+              "size": 3000844
+            }
+          ]
+        },
+        {
+          "tag": "build-30",
+          "name": "Build 30",
+          "publishedAt": "2026-12-05T19:14:33Z",
+          "notes": "",
+          "assets": [
+            {
+              "name": "MyColourfulGesture-build30-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-30/MyColourfulGesture-build30-debug.apk",
+              "size": 58255562
+            },
+            {
+              "name": "MyColourfulGesture-build30-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-30/MyColourfulGesture-build30-universal.apk",
+              "size": 3000844
+            }
+          ]
+        },
         {
           "tag": "v0.9.3",
           "name": "MyColourfulGesture v0.9.3",
