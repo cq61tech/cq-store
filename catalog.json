@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:06:44Z",
+  "updatedAt": "2026-12-06T23:51:13Z",
   "items": [
     {
       "id": "whatsposed",
@@ -182,60 +182,24 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/MyColourfulGesture/",
       "repoUrl": "",
-      "latestVersion": "build-32",
-      "whatsNew": "",
+      "latestVersion": "v0.9.4",
+      "whatsNew": "## MyColourfulGesture v0.9.4\r\n\r\nThis release fixes a critical lockscreen and boot crash loop caused by `CrashGuard` accessing Credential Encrypted storage before the device is unlocked.\r\n\r\n### What's Fixed\r\n\r\n- **Direct Boot & Lockscreen Crash Loop (`CrashGuard`):** On Android 12–17, hooked processes such as Pixel Launcher (`com.google.android.apps.nexuslauncher`) and `SystemUI` start up on the lockscreen before the user unlocks the device for the first time. Previously, `CrashGuard` read and wrote its `mcg_guard` `SharedPreferences` on the default Credential Encrypted (CE) storage context during early hook initialization, throwing `java.lang.IllegalStateException: SharedPreferences in credential encrypted storage are not available until after user (id 0) is unlocked`.\r\n- **Cascading Boot Reloops & LSPosed Safe Mode:** Repeated pre-unlock crashes in hooked system processes triggered repeated crash dialogs on the lockscreen—which on certain Android 17 builds (including Evolution X with window/dialog blur active) could cascade into `system_server` restarts and force LSPosed into Safe Mode on reboot.\r\n\r\n### Technical Changes\r\n\r\n- **Device Protected Storage Migration:** Updated `com.mycolourfulgesture.hook.CrashGuard` to resolve preferences through `createDeviceProtectedStorageContext()` (after checking `isDeviceProtectedStorage`), keeping crash-tracking state accessible safely during Direct Boot before user `0` is unlocked.\r\n- **Defensive Guard Handling:** Wrapped `onStart()`, `markStable()`, and `applyToken()` in `runCatching` blocks so an unexpected storage state never crashes the host app or `SystemUI`.\r\n- **Version Bump:** Updated base `versionCode` to `103` (`0.9.4`).\r\n\r\n### Compatibility & Upgrade Notes\r\n\r\n- **Supported Systems:** Android 12–17 (SDK 31–36+) and Samsung One UI 7–8.5.\r\n- **Upgrading from v0.9.3:** Install directly over your existing build and reboot once. All saved gesture pill colors, gradients, shapes, and profiles are preserved.\r\n- **LSPosed Scope:** Keep `System UI` selected in LSPosed; if you previously enabled a launcher package in scope, Direct Boot will no longer crash it on startup.\r\n-",
       "releases": [
         {
-          "tag": "build-32",
-          "name": "Build 32",
-          "publishedAt": "2026-12-06T10:25:55Z",
-          "notes": "",
+          "tag": "v0.9.4",
+          "name": "MyColourfulGesture v0.9.4",
+          "publishedAt": "2026-12-06T17:39:20Z",
+          "notes": "## MyColourfulGesture v0.9.4\r\n\r\nThis release fixes a critical lockscreen and boot crash loop caused by `CrashGuard` accessing Credential Encrypted storage before the device is unlocked.\r\n\r\n### What's Fixed\r\n\r\n- **Direct Boot & Lockscreen Crash Loop (`CrashGuard`):** On Android 12–17, hooked processes such as Pixel Launcher (`com.google.android.apps.nexuslauncher`) and `SystemUI` start up on the lockscreen before the user unlocks the device for the first time. Previously, `CrashGuard` read and wrote its `mcg_guard` `SharedPreferences` on the default Credential Encrypted (CE) storage context during early hook initialization, throwing `java.lang.IllegalStateException: SharedPreferences in credential encrypted storage are not available until after user (id 0) is unlocked`.\r\n- **Cascading Boot Reloops & LSPosed Safe Mode:** Repeated pre-unlock crashes in hooked system processes triggered repeated crash dialogs on the lockscreen—which on certain Android 17 builds (including Evolution X with window/dialog blur active) could cascade into `system_server` restarts and force LSPosed into Safe Mode on reboot.\r\n\r\n### Technical Changes\r\n\r\n- **Device Protected Storage Migration:** Updated `com.mycolourfulgesture.hook.CrashGuard` to resolve preferences through `createDeviceProtectedStorageContext()` (after checking `isDeviceProtectedStorage`), keeping crash-tracking state accessible safely during Direct Boot before user `0` is unlocked.\r\n- **Defensive Guard Handling:** Wrapped `onStart()`, `markStable()`, and `applyToken()` in `runCatching` blocks so an unexpected storage state never crashes the host app or `SystemUI`.\r\n- **Version Bump:** Updated base `versionCode` to `103` (`0.9.4`).\r\n\r\n### Compatibility & Upgrade Notes\r\n\r\n- **Supported Systems:** Android 12–17 (SDK 31–36+) and Samsung One UI 7–8.5.\r\n- **Upgrading from v0.9.3:** Install directly over your existing build and reboot once. All saved gesture pill colors, gradients, shapes, and profiles are preserved.\r\n- **LSPosed Scope:** Keep `System UI` selected in LSPosed; if you previously enabled a launcher package in scope, Direct Boot will no longer crash it on startup.\r\n-",
           "assets": [
             {
-              "name": "MyColourfulGesture-build32-debug.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-32/MyColourfulGesture-build32-debug.apk",
+              "name": "MyColourfulGesture-v0.9.4-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.4/MyColourfulGesture-v0.9.4-debug.apk",
               "size": 58255562
             },
             {
-              "name": "MyColourfulGesture-build32-universal.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-32/MyColourfulGesture-build32-universal.apk",
-              "size": 3000844
-            }
-          ]
-        },
-        {
-          "tag": "build-31",
-          "name": "Build 31",
-          "publishedAt": "2026-12-05T19:20:52Z",
-          "notes": "",
-          "assets": [
-            {
-              "name": "MyColourfulGesture-build31-debug.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-31/MyColourfulGesture-build31-debug.apk",
-              "size": 58255562
-            },
-            {
-              "name": "MyColourfulGesture-build31-universal.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-31/MyColourfulGesture-build31-universal.apk",
-              "size": 3000844
-            }
-          ]
-        },
-        {
-          "tag": "build-30",
-          "name": "Build 30",
-          "publishedAt": "2026-12-05T19:14:33Z",
-          "notes": "",
-          "assets": [
-            {
-              "name": "MyColourfulGesture-build30-debug.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-30/MyColourfulGesture-build30-debug.apk",
-              "size": 58255562
-            },
-            {
-              "name": "MyColourfulGesture-build30-universal.apk",
-              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-30/MyColourfulGesture-build30-universal.apk",
-              "size": 3000844
+              "name": "MyColourfulGesture-v0.9.4-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/v0.9.4/MyColourfulGesture-v0.9.4-universal.apk",
+              "size": 3001356
             }
           ]
         },
