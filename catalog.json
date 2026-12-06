@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:30:08Z",
+  "updatedAt": "2026-12-06T15:06:44Z",
   "items": [
     {
       "id": "whatsposed",
@@ -182,9 +182,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/MyColourfulGesture/",
       "repoUrl": "",
-      "latestVersion": "build-31",
+      "latestVersion": "build-32",
       "whatsNew": "",
       "releases": [
+        {
+          "tag": "build-32",
+          "name": "Build 32",
+          "publishedAt": "2026-12-06T10:25:55Z",
+          "notes": "",
+          "assets": [
+            {
+              "name": "MyColourfulGesture-build32-debug.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-32/MyColourfulGesture-build32-debug.apk",
+              "size": 58255562
+            },
+            {
+              "name": "MyColourfulGesture-build32-universal.apk",
+              "url": "https://github.com/cq61tech/MyColourfulGesture/releases/download/build-32/MyColourfulGesture-build32-universal.apk",
+              "size": 3000844
+            }
+          ]
+        },
         {
           "tag": "build-31",
           "name": "Build 31",
@@ -344,16 +362,29 @@
       "author": "cq61tech",
       "shortDescription": "A XPosed Module For customizing edge back",
       "description": "A XPosed Module For customizing edge back",
-      "license": "",
+      "license": "MIT",
       "iconUrl": "https://raw.githubusercontent.com/cq61tech/cq-store/main/assets/icons/edgebackcustomizer.png",
       "bannerUrl": "",
       "sourceUrl": "https://github.com/cq61tech/EdgeBackCustomizer",
       "telegramUrl": "https://t.me/cq61stuff",
-      "websiteUrl": "",
+      "websiteUrl": "https://cq61tech.github.io/EdgeBackCustomizer/",
       "repoUrl": "",
-      "latestVersion": "v0.7.0-1",
-      "whatsNew": "• pop up",
+      "latestVersion": "v0.8.0",
+      "whatsNew": "### What's New\r\n\r\n- **Official Package ID Migration:** Migrated application ID from `com.edgeback.customizer` to `io.github.cq61tech.edgebackcustomizer` and added `android:description` metadata for official Xposed Module Repository support.\r\n- **Official Website & Docs:** Launched https://cq61tech.github.io/EdgeBackCustomizer/ featuring an interactive back pill preview, setup guide, compatibility details, and live release downloads.\r\n- **Companion App:** Added the CQ Store recommendation prompt inside the app.\r\n- **Documentation & Licensing:** Updated `README.md` with the app logo, preview screenshots, and setup instructions, and added an MIT `LICENSE`.\r\n- **CI/CD & Repo Sync:** Added an automated `Xposed-Modules-Repo` release and README sync workflow alongside optimized GitHub Actions build triggers.\r\n\r\n### Upgrade Note\r\n\r\n**Clean Reinstall Required:** Because the package ID changed to `io.github.cq61tech.edgebackcustomizer`, uninstall any `v0.7.0` or older build first, install `v0.8.0`, and re-enable **System UI** and **EdgeBackCustomizer** in LSPosed scope.",
       "releases": [
+        {
+          "tag": "v0.8.0",
+          "name": "EdgeBackCustomizer v0.8.0",
+          "publishedAt": "2026-12-06T08:39:34Z",
+          "notes": "### What's New\r\n\r\n- **Official Package ID Migration:** Migrated application ID from `com.edgeback.customizer` to `io.github.cq61tech.edgebackcustomizer` and added `android:description` metadata for official Xposed Module Repository support.\r\n- **Official Website & Docs:** Launched https://cq61tech.github.io/EdgeBackCustomizer/ featuring an interactive back pill preview, setup guide, compatibility details, and live release downloads.\r\n- **Companion App:** Added the CQ Store recommendation prompt inside the app.\r\n- **Documentation & Licensing:** Updated `README.md` with the app logo, preview screenshots, and setup instructions, and added an MIT `LICENSE`.\r\n- **CI/CD & Repo Sync:** Added an automated `Xposed-Modules-Repo` release and README sync workflow alongside optimized GitHub Actions build triggers.\r\n\r\n### Upgrade Note\r\n\r\n**Clean Reinstall Required:** Because the package ID changed to `io.github.cq61tech.edgebackcustomizer`, uninstall any `v0.7.0` or older build first, install `v0.8.0`, and re-enable **System UI** and **EdgeBackCustomizer** in LSPosed scope.",
+          "assets": [
+            {
+              "name": "app-release.apk",
+              "url": "https://github.com/cq61tech/EdgeBackCustomizer/releases/download/v0.8.0/app-release.apk",
+              "size": 2712185
+            }
+          ]
+        },
         {
           "tag": "v0.7.0-1",
           "name": "EdgeBackCustomizer v0.7.0-1",
