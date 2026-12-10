@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:15:07Z",
+  "updatedAt": "2026-12-10T21:52:52Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.0",
-      "whatsNew": "WhatsPosed v0.8.0 is here! 🚀\r\n\r\nThe long-awaited v0.8.0 update is finally here! This is one of our biggest releases yet, bringing plenty of new features, upstream improvements, and fixes.\r\n\r\n✨ New Features\r\n\r\n- GhostRoom: A private, RAM-based chat feature with AES-256-GCM encryption, accessible between WhatsPosed users.\r\n- Reaction History: Keep track of removed or changed message reactions, with customizable notification options.\r\n- Document EXIF Stripper: Automatically removes EXIF metadata from shared documents.\r\n- WhatsApp Plus Spoof: Enables selected client-side WhatsApp Plus features, including themes, icons, and stickers.\r\n- Chat Statistics: Explore message counts, media distribution, and your most active chat participants.\r\n- Sticker Saver: Save stickers as transparent PNG or animated WebP.\r\n- Silly Thing: Jumpscary Random: A fun random experience featuring five modes and a shuffle system. 👀\r\n\r\n🔄 Upstream WaEnhancer Updates\r\n\r\nUpdated from WaEnhancer 1.6.7 to 1.6.9, bringing:\r\n\r\n- Support for WhatsApp and WhatsApp Business 2.26.47.\r\n- Hide Launcher Icon feature.\r\n- Tasker integration for sent messages.\r\n- Jump to First Message button.\r\n- More flexible AntiRevoke notification filters.\r\n- Added x86_64 ABI support.\r\n\r\n🛠️ Fixes & Improvements\r\n\r\n- Refined the pinned message bar with a slimmer, frosted-glass appearance.\r\n- Improved alignment and overall UI consistency.\r\n- Fixed bottom message bar visibility and scrolling button positioning.\r\n- Various layout and clipping improvements.\r\n\r\n---\r\n\r\nA huge thank you to everyone supporting WhatsPosed, reporting issues, and helping the project grow.\r\n\r\nEnjoy WhatsPosed v0.8.0! ❤️\r\n\r\nIf you like the project, consider leaving a ⭐ on GitHub. It really helps!",
+      "latestVersion": "v0.8.1",
+      "whatsNew": "## WhatsPosed v0.8.1\r\n\r\n### Upstream Sync & WhatsApp Support\r\n- Synced with WaEnhancer upstream `1.7.0 (88f9e7dc)` with full support for WhatsApp `2.26.48.xx` (along with `2.26.45.xx`–`2.26.47.xx`).\r\n- Updated unobfuscator signatures and hook fixes for `2.26.48` (status menu, seen tick, anti-revoke status lookup, online status in contact list, locked chats, props, and media/receipt hooks).\r\n- Added upstream `1.7.0` features: Download Cover Photo (`DownloadCoverPhoto`), Clickable Ticks receipt info (`TickReceiptInfo`), Jump to First Message button, launcher icon visibility toggle, deleted message toast source filters, Tasker outbound message events, and bottom bar label mode (`bottom_bar_mode`).\r\n- Added `x86_64` ABI support in build configuration.\r\n\r\n### WhatsPosed Theme Engine & UI Fixes\r\n- Preserved custom theme coordinator (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens while safeguarding custom themes against Monet overrides in `CustomThemeV2`.\r\n- Restored missing `android.os.Build` import in `CustomThemeV2` after upstream merge.\r\n- Kept WhatsPosed package identity (`io.github.cq61tech.whatsposed` / `.w4b` for Business), release endpoints, and localized strings (`WAE` / `WaEnhancer` updated to `WhatsPosed` while retaining upstream GPL-3.0 attribution).\r\n-",
       "releases": [
+        {
+          "tag": "v0.8.1",
+          "name": "WhatsPosed v0.8.1",
+          "publishedAt": "2026-12-10T13:41:07Z",
+          "notes": "## WhatsPosed v0.8.1\r\n\r\n### Upstream Sync & WhatsApp Support\r\n- Synced with WaEnhancer upstream `1.7.0 (88f9e7dc)` with full support for WhatsApp `2.26.48.xx` (along with `2.26.45.xx`–`2.26.47.xx`).\r\n- Updated unobfuscator signatures and hook fixes for `2.26.48` (status menu, seen tick, anti-revoke status lookup, online status in contact list, locked chats, props, and media/receipt hooks).\r\n- Added upstream `1.7.0` features: Download Cover Photo (`DownloadCoverPhoto`), Clickable Ticks receipt info (`TickReceiptInfo`), Jump to First Message button, launcher icon visibility toggle, deleted message toast source filters, Tasker outbound message events, and bottom bar label mode (`bottom_bar_mode`).\r\n- Added `x86_64` ABI support in build configuration.\r\n\r\n### WhatsPosed Theme Engine & UI Fixes\r\n- Preserved custom theme coordinator (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens while safeguarding custom themes against Monet overrides in `CustomThemeV2`.\r\n- Restored missing `android.os.Build` import in `CustomThemeV2` after upstream merge.\r\n- Kept WhatsPosed package identity (`io.github.cq61tech.whatsposed` / `.w4b` for Business), release endpoints, and localized strings (`WAE` / `WaEnhancer` updated to `WhatsPosed` while retaining upstream GPL-3.0 attribution).\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.1.3FF6E07E.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.1/WhatsPosed-0.8.1.3FF6E07E.apk",
+              "size": 24555775
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.1.3FF6E07E.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.1/WhatsPosed-Business-0.8.1.3FF6E07E.apk",
+              "size": 24506647
+            }
+          ]
+        },
         {
           "tag": "v0.8.0",
           "name": "WhatsPosed v0.8.0",
@@ -147,19 +165,6 @@
               "name": "WhatsPosed-0.6.8-1.A76A7539.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.8-1/WhatsPosed-0.6.8-1.A76A7539.apk",
               "size": 16703173
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.8",
-          "name": "WhatsPosed v0.6.8",
-          "publishedAt": "2026-11-22T11:36:57Z",
-          "notes": "## What's New in v0.6.8\r\n\r\n### Unified Themes Center & Conflict-Free Architecture\r\nIntroduced a centralized **Themes** hub (*Customization > Themes*) powered by `ThemeCoordinator` so full UI theme packs can switch cleanly without clashing with legacy overrides:\r\n\r\n- **Exclusive Theme Switching:** Switch seamlessly between **iOS 27 (Liquid Glass)**, **Material 3 Expressive**, and **Default (Stock WhatsApp)**.\r\n- **Automatic Conflict Guards:** Selecting **iOS 27** automatically suspends Monet/manual color overrides, custom home toolbar titles, and manual bubble overrides at the hook level—restoring your settings when switching back—while relocating manual color, Monet, and bubble controls into a dedicated **Manual Colors, Monet & Bubbles** screen.\r\n- **Signature Theme Docks:** Each theme automatically applies its matching floating dock (**Liquid Glass** for iOS 27, **Material You Pill** for Material 3 Expressive) while leaving dock presets and geometry freely customizable afterward.\r\n\r\n---\r\n\r\n### iOS 27 (Liquid Glass) Theme Pack\r\nAdded a full iOS 27 visual overhaul with fine-grained toggles inside the Themes screen:\r\n\r\n- **2-Tier iOS Home Header & Liquid Glass `•••` Menu:** Features a frosted circular `•••` pill on the left, frosted camera and bright green `+` new-chat button on the right, and a bold dynamic 2nd-tier header (*Chats / Updates / Calls*) with support for the hidden archive tap/long-press gesture.\r\n- **Smart Toolbar Decluttering:** Extra home toolbar action icons (such as restart, ghost mode, clear/trash, and seen toggles) automatically tuck into the `•••` **Liquid Glass** dropdown menu alongside WhatsApp's native overflow menu.\r\n- **Bundled SF Pro Typography:** Embedded SF Pro Display (`Regular`, `Medium`, `Semibold`, `Bold`) directly into the module for authentic iOS typography across WhatsApp.\r\n- **OLED Canvas, Liquid Glass Overlays & iOS Bubbles:** Pure `#000000` OLED dark / crisp white light surfaces, frosted search pill, native iOS-styled chat bubbles, Liquid Glass reaction trays, menus, bottom sheets, dialogs (with Android 12+ background blur), glass scroll-to-bottom pill, and InsetGrouped contact/settings cards.\r\n\r\n---\r\n\r\n### Material You Pill Dock Preset\r\n- Added the **Material You Pill** preset to the Floating Bottom Bar editor, featuring a dynamic Monet capsule with a full-height active indicator pill wrapping both the tab icon and label, plus clean Liquid Glass chat handoff when switching themes.\r\n-",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.8.6A4374E1.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.8/WhatsPosed-0.6.8.6A4374E1.apk",
-              "size": 16703169
             }
           ]
         }
