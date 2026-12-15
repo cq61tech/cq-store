@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:07:29Z",
+  "updatedAt": "2026-12-15T13:39:35Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.1",
-      "whatsNew": "## WhatsPosed v0.8.1\r\n\r\n### Upstream Sync & WhatsApp Support\r\n- Synced with WaEnhancer upstream `1.7.0 (88f9e7dc)` with full support for WhatsApp `2.26.48.xx` (along with `2.26.45.xx`–`2.26.47.xx`).\r\n- Updated unobfuscator signatures and hook fixes for `2.26.48` (status menu, seen tick, anti-revoke status lookup, online status in contact list, locked chats, props, and media/receipt hooks).\r\n- Added upstream `1.7.0` features: Download Cover Photo (`DownloadCoverPhoto`), Clickable Ticks receipt info (`TickReceiptInfo`), Jump to First Message button, launcher icon visibility toggle, deleted message toast source filters, Tasker outbound message events, and bottom bar label mode (`bottom_bar_mode`).\r\n- Added `x86_64` ABI support in build configuration.\r\n\r\n### WhatsPosed Theme Engine & UI Fixes\r\n- Preserved custom theme coordinator (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens while safeguarding custom themes against Monet overrides in `CustomThemeV2`.\r\n- Restored missing `android.os.Build` import in `CustomThemeV2` after upstream merge.\r\n- Kept WhatsPosed package identity (`io.github.cq61tech.whatsposed` / `.w4b` for Business), release endpoints, and localized strings (`WAE` / `WaEnhancer` updated to `WhatsPosed` while retaining upstream GPL-3.0 attribution).\r\n-",
+      "latestVersion": "v0.8.2",
+      "whatsNew": "## WhatsPosed v0.8.2\r\n\r\n### New Features\r\n- **Remove Media Caption Limit:** Added a toggle under **Media > Other** (also searchable in WhatsPosed Settings) to lift the 1024-character restriction on photo, video, and document captions and hide the caption length counter in the composer.\r\n\r\n### Improvements & Compatibility\r\n- Added English and Turkish localizations for the media caption limit option.\r\n- Built on the WaEnhancer `1.7.0 (88f9e7dc)` upstream base with full support for WhatsApp and WhatsApp Business `2.26.48.xx`.\r\n- Preserved WhatsPosed custom themes (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens.\r\n-",
       "releases": [
+        {
+          "tag": "v0.8.2",
+          "name": "WhatsPosed v0.8.2",
+          "publishedAt": "2026-12-14T15:22:07Z",
+          "notes": "## WhatsPosed v0.8.2\r\n\r\n### New Features\r\n- **Remove Media Caption Limit:** Added a toggle under **Media > Other** (also searchable in WhatsPosed Settings) to lift the 1024-character restriction on photo, video, and document captions and hide the caption length counter in the composer.\r\n\r\n### Improvements & Compatibility\r\n- Added English and Turkish localizations for the media caption limit option.\r\n- Built on the WaEnhancer `1.7.0 (88f9e7dc)` upstream base with full support for WhatsApp and WhatsApp Business `2.26.48.xx`.\r\n- Preserved WhatsPosed custom themes (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens.\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.2.6D93807D.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.2/WhatsPosed-0.8.2.6D93807D.apk",
+              "size": 24556275
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.2.6D93807D.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.2/WhatsPosed-Business-0.8.2.6D93807D.apk",
+              "size": 24507151
+            }
+          ]
+        },
         {
           "tag": "v0.8.1",
           "name": "WhatsPosed v0.8.1",
@@ -152,19 +170,6 @@
               "name": "WhatsPosed-0.6.9-beta.8C6E46BF.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.9-beta/WhatsPosed-0.6.9-beta.8C6E46BF.apk",
               "size": 17382230
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.8-1",
-          "name": "WhatsPosed v0.6.8-1",
-          "publishedAt": "2026-11-22T12:43:41Z",
-          "notes": "## What's New in v0.6.8-1\r\n\r\n### iOS 27 Theme Polish & Layout Fixes\r\n- **`•••` Liquid Glass Quick Menu:** Extra home toolbar action icons (such as ghost mode, restart, trash, and seen toggles) now automatically tuck into the left `•••` **Liquid Glass** dropdown menu alongside WhatsApp's native overflow menu (*More Options*), leaving only the frosted camera and green `+` button on the top right.\r\n- **R8-Safe Green `+` Alignment:** Replaced obfuscation-sensitive toolbar gravity reflection with direct layout positioning so the circular green new-chat button stays cleanly pinned to the right edge.\r\n- **Status & Search Bar Spacing:** Fixed an overlap where the 2nd-tier large header (*Chats / Updates / Calls*) clipped the top of circular status cards (`IGStatus`) and crowded the search bar.\r\n- **Archive Gesture & Duplicate Icon Guard:** Connected the hidden archive multi-tap / long-press shortcut directly to the large header title and automatically paused the legacy `New Chat` toolbar icon when the iOS 27 header is active.\r\n\r\n### Build Scripts & Documentation\r\n- **Upstream Sync & Rebrand Hardening:** Updated `rebrand.sh` to properly parse hyphenated version strings (`0.6.8-1`) and preserve all custom Compose activities (`ThemesActivity`, `ManualColorsActivity`, `MaterialExpressiveActivity`, `ElasticMessagesActivity`, `FloatingBarActivity`, `AppearanceActivity`) in `AndroidManifest.xml`, alongside safer merge protection in `wpmerge.sh`.\r\n- **README Refresh:** Updated `README.md` with the WhatsPosed logo, UI screenshots, compatibility matrix, and honest platform notes.\r\n-",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.8-1.A76A7539.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.8-1/WhatsPosed-0.6.8-1.A76A7539.apk",
-              "size": 16703173
             }
           ]
         }
