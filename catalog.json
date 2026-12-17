@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:25:58Z",
+  "updatedAt": "2026-12-17T12:15:57Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.2",
-      "whatsNew": "## WhatsPosed v0.8.2\r\n\r\n### New Features\r\n- **Remove Media Caption Limit:** Added a toggle under **Media > Other** (also searchable in WhatsPosed Settings) to lift the 1024-character restriction on photo, video, and document captions and hide the caption length counter in the composer.\r\n\r\n### Improvements & Compatibility\r\n- Added English and Turkish localizations for the media caption limit option.\r\n- Built on the WaEnhancer `1.7.0 (88f9e7dc)` upstream base with full support for WhatsApp and WhatsApp Business `2.26.48.xx`.\r\n- Preserved WhatsPosed custom themes (`iOS 27`, `MIUIX`, `SkeuoUI`), `FloatingBottomBar`, `BubbleColors`, and custom Compose screens.\r\n-",
+      "latestVersion": "v0.8.3",
+      "whatsNew": "## WhatsPosed v0.8.3\r\n\r\n### Highlights & Improvements\r\n- **iOS 27 Spotlight Context Menu Overhaul:**\r\n  - Detached the native action menu from the reaction tray so the layout stacks cleanly in order: reaction tray, focused message bubble, Liquid Glass action menu, and WhatsPosed quick action chips.\r\n  - Applied full Liquid Glass styling to the action menu and highlighted destructive actions (Delete) in red.\r\n  - Fixed a `ClassCastException` during context menu inflation.\r\n  - Blocked WhatsApp's `PopupWindow` touch interceptor and post-show layout updates so tapping menu actions (Reply, Copy, Delete, More Options) no longer leaks clicks to the chat behind the menu.\r\n  - Centered the reaction tray and menu elements horizontally to prevent screen overflow.\r\n  - Improved message bubble snapshots by stripping selection checkmarks and date dividers, and wrapped tall/media messages in a scrollable container so they stay readable instead of shrinking.\r\n  - Increased the Gaussian blur intensity on the Spotlight backdrop for Android 12+.\r\n- **iOS 27 Home Header & IGStatus Fix:**\r\n  - Fixed `IGStatus` status circles overlapping the translucent iOS 27 Home header (\"Chats\") and cleaned up redundant top list padding.\r\n- **Compact AGSL Liquid Glass Dock Search Pill:**\r\n  - Added a compact AGSL-powered Liquid Glass search pill for the floating bottom bar.\r\n- **In-App Search Catalog:**\r\n  - Indexed newly added theme and customization settings so they appear in WhatsPosed's feature search.\r\n\r\n### Compatibility\r\n- Supported WhatsApp version: **2.26.48** (Standard & Business)\r\n-",
       "releases": [
+        {
+          "tag": "v0.8.3",
+          "name": "WhatsPosed v0.8.3",
+          "publishedAt": "2026-12-17T05:02:30Z",
+          "notes": "## WhatsPosed v0.8.3\r\n\r\n### Highlights & Improvements\r\n- **iOS 27 Spotlight Context Menu Overhaul:**\r\n  - Detached the native action menu from the reaction tray so the layout stacks cleanly in order: reaction tray, focused message bubble, Liquid Glass action menu, and WhatsPosed quick action chips.\r\n  - Applied full Liquid Glass styling to the action menu and highlighted destructive actions (Delete) in red.\r\n  - Fixed a `ClassCastException` during context menu inflation.\r\n  - Blocked WhatsApp's `PopupWindow` touch interceptor and post-show layout updates so tapping menu actions (Reply, Copy, Delete, More Options) no longer leaks clicks to the chat behind the menu.\r\n  - Centered the reaction tray and menu elements horizontally to prevent screen overflow.\r\n  - Improved message bubble snapshots by stripping selection checkmarks and date dividers, and wrapped tall/media messages in a scrollable container so they stay readable instead of shrinking.\r\n  - Increased the Gaussian blur intensity on the Spotlight backdrop for Android 12+.\r\n- **iOS 27 Home Header & IGStatus Fix:**\r\n  - Fixed `IGStatus` status circles overlapping the translucent iOS 27 Home header (\"Chats\") and cleaned up redundant top list padding.\r\n- **Compact AGSL Liquid Glass Dock Search Pill:**\r\n  - Added a compact AGSL-powered Liquid Glass search pill for the floating bottom bar.\r\n- **In-App Search Catalog:**\r\n  - Indexed newly added theme and customization settings so they appear in WhatsPosed's feature search.\r\n\r\n### Compatibility\r\n- Supported WhatsApp version: **2.26.48** (Standard & Business)\r\n-",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.3.87496FC3.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.3/WhatsPosed-0.8.3.87496FC3.apk",
+              "size": 24573927
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.3.87496FC3.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.3/WhatsPosed-Business-0.8.3.87496FC3.apk",
+              "size": 24524803
+            }
+          ]
+        },
         {
           "tag": "v0.8.2",
           "name": "WhatsPosed v0.8.2",
@@ -157,19 +175,6 @@
               "name": "WhatsPosed-Business-0.6.9.E21C54BE.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.9/WhatsPosed-Business-0.6.9.E21C54BE.apk",
               "size": 17383419
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.9-beta",
-          "name": "WhatsPosed v0.6.9-beta",
-          "publishedAt": "2026-11-26T17:15:47Z",
-          "notes": "Just for pop up pls update",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.9-beta.8C6E46BF.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.9-beta/WhatsPosed-0.6.9-beta.8C6E46BF.apk",
-              "size": 17382230
             }
           ]
         }
