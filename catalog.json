@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:43:45Z",
+  "updatedAt": "2026-12-18T11:54:44Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,22 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.3",
-      "whatsNew": "## WhatsPosed v0.8.3\r\n\r\n### Highlights & Improvements\r\n- **iOS 27 Spotlight Context Menu Overhaul:**\r\n  - Detached the native action menu from the reaction tray so the layout stacks cleanly in order: reaction tray, focused message bubble, Liquid Glass action menu, and WhatsPosed quick action chips.\r\n  - Applied full Liquid Glass styling to the action menu and highlighted destructive actions (Delete) in red.\r\n  - Fixed a `ClassCastException` during context menu inflation.\r\n  - Blocked WhatsApp's `PopupWindow` touch interceptor and post-show layout updates so tapping menu actions (Reply, Copy, Delete, More Options) no longer leaks clicks to the chat behind the menu.\r\n  - Centered the reaction tray and menu elements horizontally to prevent screen overflow.\r\n  - Improved message bubble snapshots by stripping selection checkmarks and date dividers, and wrapped tall/media messages in a scrollable container so they stay readable instead of shrinking.\r\n  - Increased the Gaussian blur intensity on the Spotlight backdrop for Android 12+.\r\n- **iOS 27 Home Header & IGStatus Fix:**\r\n  - Fixed `IGStatus` status circles overlapping the translucent iOS 27 Home header (\"Chats\") and cleaned up redundant top list padding.\r\n- **Compact AGSL Liquid Glass Dock Search Pill:**\r\n  - Added a compact AGSL-powered Liquid Glass search pill for the floating bottom bar.\r\n- **In-App Search Catalog:**\r\n  - Indexed newly added theme and customization settings so they appear in WhatsPosed's feature search.\r\n\r\n### Compatibility\r\n- Supported WhatsApp version: **2.26.48** (Standard & Business)\r\n-",
+      "latestVersion": "v0.8.4-beta",
+      "whatsNew": "I didn't like this update, I'm just making it publicly available for WhatsApp new version support. A stable update will be coming soon, stay tuned.",
       "releases": [
+        {
+          "tag": "v0.8.4-beta",
+          "name": "WhatsPosed v0.8.4 beta",
+          "publishedAt": "2026-12-18T05:57:54Z",
+          "notes": "I didn't like this update, I'm just making it publicly available for WhatsApp new version support. A stable update will be coming soon, stay tuned.",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.3.BA70216F.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.4-beta/WhatsPosed-0.8.3.BA70216F.apk",
+              "size": 24607303
+            }
+          ]
+        },
         {
           "tag": "v0.8.3",
           "name": "WhatsPosed v0.8.3",
@@ -157,24 +170,6 @@
               "name": "WhatsPosed-0.7.0.EE4937DB.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.0/WhatsPosed-0.7.0.EE4937DB.apk",
               "size": 17432543
-            }
-          ]
-        },
-        {
-          "tag": "v0.6.9",
-          "name": "WhatsPosed v0.6.9",
-          "publishedAt": "2026-11-27T05:12:07Z",
-          "notes": "## What's New in WhatsPosed v0.6.9\r\n\r\n### New Features\r\n- **WhatsApp Compatibility:** Added support for WhatsApp `2.26.46.xx`\r\n- **MIUIx Theme (MIUI 12–14) — Added to Themes Center:**\r\n  - Full MIUI-style WhatsApp UI theme pack available inside **Themes Center**\r\n  - Embedded MiSans typography and built-in Xiaomi home screen wallpapers with readability dimming\r\n  - Selectable accent colors (**MIUI Blue** and **WhatsApp Green**)\r\n  - Bordered frosted filter pills, MIUI squircle FAB, focused input box, and MIUIx chat bubbles\r\n  - Bottom-aligned MIUI 14 dialogs with 50/50 oval pill buttons\r\n  - Automatically pauses conflicting legacy wallpaper, Monet, manual color, and bubble settings while active\r\n  - New **MIUIx Frosted Dock** preset added to the **Floating Bottom Bar**\r\n- **Quick Tools Hub:**\r\n  - Consolidates home toolbar shortcuts (Ghost Mode, Freeze Last Seen, DND, Deleted Messages, Custom Privacy, New Chat, Translate, Restart, and Settings) into a unified 2×2 grid menu\r\n  - Live ON/OFF status badges and detailed control dialogs for each action\r\n  - Theme-aware dialog styling that adapts to MIUIx, iOS 27, and Material Expressive\r\n- **Voice Notes:** Added a playback speed slider, high-quality 48 kHz recording, adjustable noise suppression levels (Light, Medium, Strong, Max), and automatic transcoding for unsupported AAC audio\r\n- **Video Notes:** Added a download button for video notes\r\n- **Status:** Added an expiration countdown timer in the status viewer\r\n- **Custom Theme:** Automatically disables WhatsApp's built-in app themes while custom colors are enabled so color maps stay accurate, and restores your original theme when turned off\r\n\r\n### Improvements & Fixes\r\n- Refined floating bottom bar pill background logic and dock customization\r\n- Fixed button contrast and dialog clipping issues in the MIUIx theme\r\n- Fixed WhatsApp crashing on launch when separated groups are enabled\r\n- Fixed black system bar flickering over the home wallpaper on some devices\r\n- Fixed stuck feature-loading notifications when WhatsApp is killed during loading\r\n- Fixed hook compatibility on newer WhatsApp builds (props resolver, status profile photo, and tablet layout chat detection)\r\n-",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.6.9.E21C54BE.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.9/WhatsPosed-0.6.9.E21C54BE.apk",
-              "size": 17432543
-            },
-            {
-              "name": "WhatsPosed-Business-0.6.9.E21C54BE.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.6.9/WhatsPosed-Business-0.6.9.E21C54BE.apk",
-              "size": 17383419
             }
           ]
         }
