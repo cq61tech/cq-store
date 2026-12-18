@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:15Z",
+  "updatedAt": "2026-12-18T21:31:44Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,22 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.4-beta",
-      "whatsNew": "I didn't like this update, I'm just making it publicly available for WhatsApp new version support. A stable update will be coming soon, stay tuned.",
+      "latestVersion": "v0.8.4",
+      "whatsNew": "## WhatsPosed v0.8.4 (D9B822)\r\n\r\n### Compatibility\r\n- Added support for WhatsApp & WhatsApp Business **2.26.49.93**.\r\n\r\n### Bug Fixes & Improvements\r\n- **Liquid Glass Chat Header:** Fixed the black stock bar appearing behind the floating top pills when a pinned message is active, and removed top inset clipping so messages scroll smoothly behind the header.\r\n- **Scroll-to-Bottom Button:** Fixed the scroll-to-bottom button disappearing or collapsing when Liquid Glass chat is active by switching positioning to `translationY` and resolving a conflict with iOS 27 glass FAB styling.\r\n- **Microphone Button Visibility:** Fixed an intermittent opening race condition where the voice note button could stay invisible until typing a character.\r\n- **iOS 27 Settings Sync:** Synced the **Liquid Glass chat** toggle under iOS 27 theme settings with the **Liquid Glass chat UI** option under Manual Colors so toggling it works reliably from either screen.\r\n\r\n### Support\r\n- Support & Donations: [@cq61donatebot](https://t.me/cq61donatebot)\r\n\r\nThis release has bug fixes but not %100 perfect",
       "releases": [
+        {
+          "tag": "v0.8.4",
+          "name": "WhatsPosed v0.8.4",
+          "publishedAt": "2026-12-18T20:13:00Z",
+          "notes": "## WhatsPosed v0.8.4 (D9B822)\r\n\r\n### Compatibility\r\n- Added support for WhatsApp & WhatsApp Business **2.26.49.93**.\r\n\r\n### Bug Fixes & Improvements\r\n- **Liquid Glass Chat Header:** Fixed the black stock bar appearing behind the floating top pills when a pinned message is active, and removed top inset clipping so messages scroll smoothly behind the header.\r\n- **Scroll-to-Bottom Button:** Fixed the scroll-to-bottom button disappearing or collapsing when Liquid Glass chat is active by switching positioning to `translationY` and resolving a conflict with iOS 27 glass FAB styling.\r\n- **Microphone Button Visibility:** Fixed an intermittent opening race condition where the voice note button could stay invisible until typing a character.\r\n- **iOS 27 Settings Sync:** Synced the **Liquid Glass chat** toggle under iOS 27 theme settings with the **Liquid Glass chat UI** option under Manual Colors so toggling it works reliably from either screen.\r\n\r\n### Support\r\n- Support & Donations: [@cq61donatebot](https://t.me/cq61donatebot)\r\n\r\nThis release has bug fixes but not %100 perfect",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.4.D9B822C5.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.4/WhatsPosed-0.8.4.D9B822C5.apk",
+              "size": 24590359
+            }
+          ]
+        },
         {
           "tag": "v0.8.4-beta",
           "name": "WhatsPosed v0.8.4 beta",
@@ -156,19 +169,6 @@
             {
               "name": "WhatsPosed-0.7.2.568C1514.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.2/WhatsPosed-0.7.2.568C1514.apk",
-              "size": 17432543
-            }
-          ]
-        },
-        {
-          "tag": "v0.7.0",
-          "name": "WhatsPosed v0.7.0",
-          "publishedAt": "2026-11-27T17:10:05Z",
-          "notes": "## What's New in WhatsPosed v0.7.0\r\n\r\n### Fixes\r\n- **IGStatus:** Fixed the `GetViewConversation method not found` error on newer WhatsApp `2.26.46.xx` builds (including `2.26.46.82`) by resolving the conversation view method across the `ConversationsFragment` hierarchy",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.7.0.EE4937DB.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.0/WhatsPosed-0.7.0.EE4937DB.apk",
               "size": 17432543
             }
           ]
