@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:39:43Z",
+  "updatedAt": "2026-12-19T11:24:46Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.4",
-      "whatsNew": "## WhatsPosed v0.8.4 (D9B822)\r\n\r\n### Compatibility\r\n- Added support for WhatsApp & WhatsApp Business **2.26.49.93**.\r\n\r\n### Bug Fixes & Improvements\r\n- **Liquid Glass Chat Header:** Fixed the black stock bar appearing behind the floating top pills when a pinned message is active, and removed top inset clipping so messages scroll smoothly behind the header.\r\n- **Scroll-to-Bottom Button:** Fixed the scroll-to-bottom button disappearing or collapsing when Liquid Glass chat is active by switching positioning to `translationY` and resolving a conflict with iOS 27 glass FAB styling.\r\n- **Microphone Button Visibility:** Fixed an intermittent opening race condition where the voice note button could stay invisible until typing a character.\r\n- **iOS 27 Settings Sync:** Synced the **Liquid Glass chat** toggle under iOS 27 theme settings with the **Liquid Glass chat UI** option under Manual Colors so toggling it works reliably from either screen.\r\n\r\n### Support\r\n- Support & Donations: [@cq61donatebot](https://t.me/cq61donatebot)\r\n\r\nThis release has bug fixes but not %100 perfect",
+      "latestVersion": "v0.8.5",
+      "whatsNew": "## WhatsPosed v0.8.5\r\n\r\n### New\r\n- **Stock iOS WA Dock**: Added a new bottom navigation dock preset modeled after the stock iOS WhatsApp bar. Includes a compact smoky frosted glass capsule (without harsh edge refraction), uniform hairline border, tighter icon and label spacing, a concentric dark active tab pill wrapping both icon and label, and a matching same-height circular glass search button with a thin magnifying glass icon on the right.\r\n- **Dock Style Switcher**: Added a quick toggle inside Themes under iOS 27 (with live mini preview) and in the Floating Bottom Bar screen so you can switch freely between **iOS-like Dock (Liquid Glass)** and **Stock iOS WA Dock**. Both presets remain intact and customizable.\r\n\r\n### Fixes & Improvements\r\n- **Voice Note & Action Button Visibility**: Fixed a bug in Liquid Glass Chat where `voice_note_btn` could turn invisible while still accepting long presses to record. Added a cached `OnPreDrawListener` cleanup guard on the footer for stuck animations and clip bounds, deferred styling while buttons are `0x0`, kept `useOutlineClip = false` on circular bottom action buttons, improved dark mode icon contrast, and added one-shot RenderNode recovery.\r\n- **Elastic Messages Scroll Jitter**: Improved scrolling feel by removing premature press deformation on `ACTION_DOWN` and switching to a critically damped gentle settle on vertical scrolling, quick right-swipe-to-reply, unengaged taps, and `ACTION_CANCEL`.\r\n- **Double-Tap Reactions**: Fixed `OnMultiClickListener` resetting the tap count to `0` instead of `1` after timeout, and cleared WhatsApp's native row `OnTouchListener` on bind when Elastic Messages is disabled so double-taps trigger custom reactions instead of opening the iOS 27 Spotlight menu.\r\n- **Liquid Glass Chat Top Bar & Scroll Button**: Fixed dark background bleed behind pinned message headers (`search_fragment_and_toolbar_holder`), prevented `scroll_bottom` from collapsing inside its container by positioning it with `translationY`, and synced the Liquid Glass Chat toggle between iOS 27 and Manual Colors.\r\n- **In-App Search Index**: Registered **Elastic Messages** (`elastic_messages_editor`) in `FeatureCatalog` and `SearchActivity` with English and Turkish keywords so it opens `ElasticMessagesActivity` directly from search.\r\n\r\n### Notes\r\n- Version: `0.8.5` (versionCode `36`)\r\n- Verified on WhatsApp `2.26.49.93`\r\n- Variants: `WhatsPosed` and `WhatsPosed Business`",
       "releases": [
+        {
+          "tag": "v0.8.5",
+          "name": "WhatsPosed v0.8.5",
+          "publishedAt": "2026-12-19T06:04:28Z",
+          "notes": "## WhatsPosed v0.8.5\r\n\r\n### New\r\n- **Stock iOS WA Dock**: Added a new bottom navigation dock preset modeled after the stock iOS WhatsApp bar. Includes a compact smoky frosted glass capsule (without harsh edge refraction), uniform hairline border, tighter icon and label spacing, a concentric dark active tab pill wrapping both icon and label, and a matching same-height circular glass search button with a thin magnifying glass icon on the right.\r\n- **Dock Style Switcher**: Added a quick toggle inside Themes under iOS 27 (with live mini preview) and in the Floating Bottom Bar screen so you can switch freely between **iOS-like Dock (Liquid Glass)** and **Stock iOS WA Dock**. Both presets remain intact and customizable.\r\n\r\n### Fixes & Improvements\r\n- **Voice Note & Action Button Visibility**: Fixed a bug in Liquid Glass Chat where `voice_note_btn` could turn invisible while still accepting long presses to record. Added a cached `OnPreDrawListener` cleanup guard on the footer for stuck animations and clip bounds, deferred styling while buttons are `0x0`, kept `useOutlineClip = false` on circular bottom action buttons, improved dark mode icon contrast, and added one-shot RenderNode recovery.\r\n- **Elastic Messages Scroll Jitter**: Improved scrolling feel by removing premature press deformation on `ACTION_DOWN` and switching to a critically damped gentle settle on vertical scrolling, quick right-swipe-to-reply, unengaged taps, and `ACTION_CANCEL`.\r\n- **Double-Tap Reactions**: Fixed `OnMultiClickListener` resetting the tap count to `0` instead of `1` after timeout, and cleared WhatsApp's native row `OnTouchListener` on bind when Elastic Messages is disabled so double-taps trigger custom reactions instead of opening the iOS 27 Spotlight menu.\r\n- **Liquid Glass Chat Top Bar & Scroll Button**: Fixed dark background bleed behind pinned message headers (`search_fragment_and_toolbar_holder`), prevented `scroll_bottom` from collapsing inside its container by positioning it with `translationY`, and synced the Liquid Glass Chat toggle between iOS 27 and Manual Colors.\r\n- **In-App Search Index**: Registered **Elastic Messages** (`elastic_messages_editor`) in `FeatureCatalog` and `SearchActivity` with English and Turkish keywords so it opens `ElasticMessagesActivity` directly from search.\r\n\r\n### Notes\r\n- Version: `0.8.5` (versionCode `36`)\r\n- Verified on WhatsApp `2.26.49.93`\r\n- Variants: `WhatsPosed` and `WhatsPosed Business`",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.5.A5F54819.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.5/WhatsPosed-0.8.5.A5F54819.apk",
+              "size": 24607723
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.5.A5F54819.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.5/WhatsPosed-Business-0.8.5.A5F54819.apk",
+              "size": 24558603
+            }
+          ]
+        },
         {
           "tag": "v0.8.4",
           "name": "WhatsPosed v0.8.4",
@@ -157,19 +175,6 @@
               "name": "WhatsPosed-0.7.6.FC4CED4E.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.6/WhatsPosed-0.7.6.FC4CED4E.apk",
               "size": 17820931
-            }
-          ]
-        },
-        {
-          "tag": "v0.7.2",
-          "name": "WhatsPosed v0.7.2",
-          "publishedAt": "2026-11-28T18:33:37Z",
-          "notes": "## What's New in WhatsPosed v0.7.2\r\n\r\n### Fixes\r\n- **Floating Bottom Bar:** Fixed a crash (`NullPointerException` in `dispatchDetachedFromWindow`) when closing WhatsApp from recents on One UI 8 / Android 16 by deferring overlay view removal during window detach\r\n- **Chat Floating Tools:** Fixed bottom-row button labels being clipped inside the expanded tools panel by dynamically measuring the panel's content height instead of using a fixed size\r\n-",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.7.2.568C1514.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.2/WhatsPosed-0.7.2.568C1514.apk",
-              "size": 17432543
             }
           ]
         }
