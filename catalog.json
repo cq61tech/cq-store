@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:58:18Z",
+  "updatedAt": "2026-12-25T22:25:35Z",
   "items": [
     {
       "id": "whatsposed",
@@ -20,9 +20,27 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "https://cq61tech.github.io/WhatsPosed/",
       "repoUrl": "",
-      "latestVersion": "v0.8.5",
-      "whatsNew": "## WhatsPosed v0.8.5\r\n\r\n### New\r\n- **Stock iOS WA Dock**: Added a new bottom navigation dock preset modeled after the stock iOS WhatsApp bar. Includes a compact smoky frosted glass capsule (without harsh edge refraction), uniform hairline border, tighter icon and label spacing, a concentric dark active tab pill wrapping both icon and label, and a matching same-height circular glass search button with a thin magnifying glass icon on the right.\r\n- **Dock Style Switcher**: Added a quick toggle inside Themes under iOS 27 (with live mini preview) and in the Floating Bottom Bar screen so you can switch freely between **iOS-like Dock (Liquid Glass)** and **Stock iOS WA Dock**. Both presets remain intact and customizable.\r\n\r\n### Fixes & Improvements\r\n- **Voice Note & Action Button Visibility**: Fixed a bug in Liquid Glass Chat where `voice_note_btn` could turn invisible while still accepting long presses to record. Added a cached `OnPreDrawListener` cleanup guard on the footer for stuck animations and clip bounds, deferred styling while buttons are `0x0`, kept `useOutlineClip = false` on circular bottom action buttons, improved dark mode icon contrast, and added one-shot RenderNode recovery.\r\n- **Elastic Messages Scroll Jitter**: Improved scrolling feel by removing premature press deformation on `ACTION_DOWN` and switching to a critically damped gentle settle on vertical scrolling, quick right-swipe-to-reply, unengaged taps, and `ACTION_CANCEL`.\r\n- **Double-Tap Reactions**: Fixed `OnMultiClickListener` resetting the tap count to `0` instead of `1` after timeout, and cleared WhatsApp's native row `OnTouchListener` on bind when Elastic Messages is disabled so double-taps trigger custom reactions instead of opening the iOS 27 Spotlight menu.\r\n- **Liquid Glass Chat Top Bar & Scroll Button**: Fixed dark background bleed behind pinned message headers (`search_fragment_and_toolbar_holder`), prevented `scroll_bottom` from collapsing inside its container by positioning it with `translationY`, and synced the Liquid Glass Chat toggle between iOS 27 and Manual Colors.\r\n- **In-App Search Index**: Registered **Elastic Messages** (`elastic_messages_editor`) in `FeatureCatalog` and `SearchActivity` with English and Turkish keywords so it opens `ElasticMessagesActivity` directly from search.\r\n\r\n### Notes\r\n- Version: `0.8.5` (versionCode `36`)\r\n- Verified on WhatsApp `2.26.49.93`\r\n- Variants: `WhatsPosed` and `WhatsPosed Business`",
+      "latestVersion": "v0.8.6",
+      "whatsNew": "## New\r\n- Added support for WhatsApp 2.27.1 (WhatsApp 2.26.45 and older are no longer supported)\r\n- Added a live total download counter on the WhatsPosed home screen\r\n- Added \"Automatic transcription\": voice messages are transcribed as soon as they are downloaded or sent, using the selected provider and your own API quota\r\n- Added \"Organize home screen buttons\": drag buttons into order and choose which ones stay on the toolbar and which go to the menu (works alongside Quick Tools Hub)\r\n\r\n## Improved\r\n- Audio transcription no longer requires WhatsApp's transcription model download and now shows the reason when it fails\r\n- Color options now include a button to restore the default color and describe what each color changes\r\n- Options that depend on a disabled setting now appear dimmed\r\n\r\n## Fixed\r\n- Fixed the FloatingBottomBar detach NullPointerException crash when closing WhatsApp\r\n- Fixed messages deleted by a group admin not being kept by anti-revoke\r\n- Fixed the deleted message icon not showing in some cases\r\n- Fixed the video player layout in the media preview so controls appear below the video\r\n- Fixed the custom wallpaper not showing on the home screen with the native floating bar enabled\r\n- Fixed hard-to-read contact verification text in the light theme\r\n- Fixed LSPosed and Vector showing an update prompt when the latest version was already installed\r\n\r\n## Compatibility & Notes\r\n- Version: 0.8.6 (versionCode 37)\r\n- Package: `io.github.cq61tech.whatsposed`\r\n- Standard WhatsApp build tested and working on WhatsApp 2.27.1",
       "releases": [
+        {
+          "tag": "v0.8.6",
+          "name": "WhatsPosed v0.8.6",
+          "publishedAt": "2026-12-25T15:38:25Z",
+          "notes": "## New\r\n- Added support for WhatsApp 2.27.1 (WhatsApp 2.26.45 and older are no longer supported)\r\n- Added a live total download counter on the WhatsPosed home screen\r\n- Added \"Automatic transcription\": voice messages are transcribed as soon as they are downloaded or sent, using the selected provider and your own API quota\r\n- Added \"Organize home screen buttons\": drag buttons into order and choose which ones stay on the toolbar and which go to the menu (works alongside Quick Tools Hub)\r\n\r\n## Improved\r\n- Audio transcription no longer requires WhatsApp's transcription model download and now shows the reason when it fails\r\n- Color options now include a button to restore the default color and describe what each color changes\r\n- Options that depend on a disabled setting now appear dimmed\r\n\r\n## Fixed\r\n- Fixed the FloatingBottomBar detach NullPointerException crash when closing WhatsApp\r\n- Fixed messages deleted by a group admin not being kept by anti-revoke\r\n- Fixed the deleted message icon not showing in some cases\r\n- Fixed the video player layout in the media preview so controls appear below the video\r\n- Fixed the custom wallpaper not showing on the home screen with the native floating bar enabled\r\n- Fixed hard-to-read contact verification text in the light theme\r\n- Fixed LSPosed and Vector showing an update prompt when the latest version was already installed\r\n\r\n## Compatibility & Notes\r\n- Version: 0.8.6 (versionCode 37)\r\n- Package: `io.github.cq61tech.whatsposed`\r\n- Standard WhatsApp build tested and working on WhatsApp 2.27.1",
+          "assets": [
+            {
+              "name": "WhatsPosed-0.8.6.768DC9B1.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.6/WhatsPosed-0.8.6.768DC9B1.apk",
+              "size": 24701715
+            },
+            {
+              "name": "WhatsPosed-Business-0.8.6.768DC9B1.apk",
+              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.8.6/WhatsPosed-Business-0.8.6.768DC9B1.apk",
+              "size": 24652595
+            }
+          ]
+        },
         {
           "tag": "v0.8.5",
           "name": "WhatsPosed v0.8.5",
@@ -162,19 +180,6 @@
               "name": "WhatsPosed-0.7.7.CAB4712D.apk",
               "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.7/WhatsPosed-0.7.7.CAB4712D.apk",
               "size": 17820939
-            }
-          ]
-        },
-        {
-          "tag": "v0.7.6",
-          "name": "WhatsPosed v0.7.6 — Sorry for Late Update",
-          "publishedAt": "2026-12-03T14:22:14Z",
-          "notes": "**WhatsPosed v0.7.6** adds full compatibility for **WhatsApp 2.26.47.xx**, merges key upstream DexKit/Unobfuscator stability fixes, and delivers a major visual and tactile overhaul to the **SkeuoUI (iOS 6 Classic)** theme.\r\n\r\n---\r\n\r\n### WhatsApp Compatibility\r\n- **Added support for WhatsApp `2.26.47.xx`** (`arrays.xml` version targets updated).\r\n- Synced core compatibility fixes from upstream WaEnhancer `1.6.7` / `1.6.8`.\r\n\r\n### SkeuoUI (iOS 6 Classic) Upgrades\r\n- **3D Dock Base Glow & Drag-to-Switch:** Removed the square active tab overlay. The active tab now casts a clipped radial white glow directly across the 3D perspective shelf and front metallic lip, with smooth drag-to-switch navigation and haptic feedback across tabs.\r\n- **Brushed Metallic Chrome FAB:** Replaced the flat FAB with a procedural horizontally-brushed anodized metal button wrapped in a polished chrome bezel, specular pillow highlights, and physical press depth.\r\n- **Accent Color Picker:** Added 4 selectable accent styles in SkeuoUI settings — **Green** (default), **Silver**, **iOS Blue**, and **System Monet**.\r\n- **Glossy Navigation Bar & Readability:** Prevented wallpaper mode from stripping the split-gloss iOS 6 top bar. Added crisp iOS 6 text drop shadows, lifted dim gray chat subtitles over busy wallpapers, and tuned the default readability dim to 42%.\r\n\r\n### Core & Stability Fixes\r\n- **DexKit & Module Update Stability:** Reopen DexKit directly from memory and resolve the updated module APK path cleanly after updates.\r\n- **IGStatus & Chat Filter Layout:** Fixed `ConversationsFragment` hierarchy and header height resolution so IGStatus loads reliably and hiding chat filters no longer leaves an empty gap.\r\n- **Status Expiration Time:** Cached missing status timestamp getters instead of failing repeatedly on every launch.\r\n- **Conversation Listener & General Fixes:** Refactored `ConversationItemListener` and ported stability fixes from upstream Plus patches.\r\n- **Build Versioning:** Fixed `versionName` reporting in `app/build.gradle.kts` (previously stuck at `0.7.2`).\r\n\r\nI an Sorry to everyone for being late.",
-          "assets": [
-            {
-              "name": "WhatsPosed-0.7.6.FC4CED4E.apk",
-              "url": "https://github.com/cq61tech/WhatsPosed/releases/download/v0.7.6/WhatsPosed-0.7.6.FC4CED4E.apk",
-              "size": 17820931
             }
           ]
         }
