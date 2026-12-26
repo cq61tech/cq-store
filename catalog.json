@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:20:24Z",
+  "updatedAt": "2026-12-26T12:19:39Z",
   "items": [
     {
       "id": "whatsposed",
@@ -458,8 +458,8 @@
       "packageId": "com.cq61tech.chilledandroid",
       "altPackageIds": [],
       "author": "cq61tech",
-      "shortDescription": "A Root-needed app for porting chilled windows to android // closed source",
-      "description": "A Root-needed app for porting chilled windows to android // closed source",
+      "shortDescription": "",
+      "description": "",
       "license": "Closed Source",
       "iconUrl": "https://raw.githubusercontent.com/cq61tech/cq-store/main/assets/icons/chilledandroid.webp",
       "bannerUrl": "",
@@ -467,23 +467,9 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "release",
-      "whatsNew": "# ChilledAndroid is tested on\r\nGalaxy S9+ | Evolution X 11.10 | Kernelsu Next |\r\n------------------------------------------------------------------------------",
-      "releases": [
-        {
-          "tag": "release",
-          "name": "ChilledAndroid",
-          "publishedAt": "2026-11-07T23:15:58Z",
-          "notes": "# ChilledAndroid is tested on\r\nGalaxy S9+ | Evolution X 11.10 | Kernelsu Next |\r\n------------------------------------------------------------------------------",
-          "assets": [
-            {
-              "name": "app-release.apk",
-              "url": "https://github.com/cq61tech/ChilledAndroid/releases/download/release/app-release.apk",
-              "size": 4553293
-            }
-          ]
-        }
-      ]
+      "latestVersion": "",
+      "whatsNew": "",
+      "releases": []
     },
     {
       "id": "androidharlemshake",
@@ -493,8 +479,8 @@
       "packageId": "dev.harlem.shake",
       "altPackageIds": [],
       "author": "cq61tech",
-      "shortDescription": "Bringing iOS 6 nostalgia to Android 12-17",
-      "description": "Bringing iOS 6 nostalgia to Android 12-17",
+      "shortDescription": "",
+      "description": "",
       "license": "",
       "iconUrl": "https://raw.githubusercontent.com/cq61tech/cq-store/main/assets/icons/androidharlemshake.jpg",
       "bannerUrl": "",
@@ -502,36 +488,9 @@
       "telegramUrl": "https://t.me/cq61stuff",
       "websiteUrl": "",
       "repoUrl": "",
-      "latestVersion": "v1.0",
-      "whatsNew": "• Fixed important bugs\r\n• Added pop up",
-      "releases": [
-        {
-          "tag": "v1.0",
-          "name": "AndroidHarlemShake v1.0",
-          "publishedAt": "2026-11-26T14:19:46Z",
-          "notes": "• Fixed important bugs\r\n• Added pop up",
-          "assets": [
-            {
-              "name": "app-debug.apk",
-              "url": "https://github.com/cq61tech/AndroidHarlemShake/releases/download/v1.0/app-debug.apk",
-              "size": 7148074
-            }
-          ]
-        },
-        {
-          "tag": "build-7",
-          "name": "build-7",
-          "publishedAt": "2026-11-16T08:44:42Z",
-          "notes": "HarlemShake apk",
-          "assets": [
-            {
-              "name": "HarlemShake.apk",
-              "url": "https://github.com/cq61tech/AndroidHarlemShake/releases/download/build-7/HarlemShake.apk",
-              "size": 7143118
-            }
-          ]
-        }
-      ]
+      "latestVersion": "",
+      "whatsNew": "",
+      "releases": []
     },
     {
       "id": "uygulamakonumaldatici",
